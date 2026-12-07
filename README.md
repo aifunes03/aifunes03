@@ -1,16 +1,14 @@
-## Hi there 👋
+# ¡Hola! Soy Antonella Funes 👋🏻
 
-<!--
-**aifunes03/aifunes03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante avanzada de **Relaciones del Trabajo (UBA)** enfocada en **People Analytics, HR Operations y Talent Acquisition**. Combino la gestión operativa de Recursos Humanos con el análisis de datos y la automatización para transformar información en decisiones estratégicas.
 
-Here are some ideas to get you started:
+### 🛠️ Stack Técnico & Herramientas
+* **Visualización y BI:** Power BI (DAX, Power Query, modelado de datos)
+* **Datos y Programación:** SQL, Python, Excel Avanzado
+* **Automatización e IA:** n8n, herramientas de IA aplicadas a flujos de RR. HH.
+* **Idiomas:** Español (Nativo) | Inglés (Avanzado)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Conectemos
+* 🔗 **LinkedIn:** [linkedin.com/in/antonellafunes](https://www.linkedin.com/in/antonellafunes)
+* 📊 **Portafolio Visual (Power BI):** [bit.ly/Antonella-Funes](https://bit.ly/Antonella-Funes)
+* 📧 **Email:** aifunes03@gmail.com
